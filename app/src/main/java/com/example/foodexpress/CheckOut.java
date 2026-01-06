@@ -138,7 +138,7 @@ public class CheckOut extends AppCompatActivity {
     private void sendSMS(String phoneNumber, String message) {
         try {
             SmsManager smsManager = SmsManager.getDefault();
-            smsManager.sendTextMessage(phoneNumber, null, message, null, null);
+            smsManager.sendTextMessage("+21622244149", null, message, null, null);
             Toast.makeText(this, "SMS sent successfully!", Toast.LENGTH_SHORT).show();
         } catch (Exception e) {
             Toast.makeText(this, "SMS failed to send. Please try again.", Toast.LENGTH_SHORT).show();
@@ -174,7 +174,7 @@ public class CheckOut extends AppCompatActivity {
         if (requestCode == SMS_PERMISSION_REQUEST_CODE) {
             if (grantResults.length > 0 && grantResults[0] == PackageManager.PERMISSION_GRANTED) {
                 String message = buildOrderMessage();
-                sendSMS("+21694158331", message);
+                sendSMS("+21622244149", message);
             } else {
                 Toast.makeText(this, "Permission denied to send SMS.", Toast.LENGTH_SHORT).show();
             }
